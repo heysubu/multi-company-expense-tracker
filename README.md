@@ -28,19 +28,19 @@ A comprehensive Excel-based expense tracking and analysis system for multi-compa
 ## 📸 System Screenshots
 
 ### Interactive Dashboard with Company Selection
-<img width="1364" height="658" alt="1" src="./screenshots/Fig2_Interactive_Macro_Enabled_Dashboard_sh.png" />
+<img width="1364" height="658" alt="1" src="https://github.com/user-attachments/assets/a3d58a60-b52b-472e-b551-e7873ab4fa08" />
 
 *Select any company from dropdown to view interactive dashboard with quarterly breakdown, expense trends, order consumption analysis, and performance comparison.*
 
 
 ### Financial Year Table View (India FY Format)
-<img width="1359" height="656" alt="3" src="./screenshots/Fig1_Financial_Year_Table_View_showing_Apri.png" />
+<img width="1359" height="656" alt="3" src="https://github.com/user-attachments/assets/28c619d8-5636-41a3-ae89-0d3b5671b288" />
 
 *Detailed table view in Indian Financial Year format (Apr-Mar) showing company expenses by month, expense type, vendor, and amount with filters.*
 
 
 ### Comparison Report with Vendor Analysis
-<img width="1360" height="662" alt="2" src="./screenshots/Fig3_Comparison_report_with_vendor_analysis.png" />
+<img width="1360" height="662" alt="2" src="https://github.com/user-attachments/assets/eb327e90-afd9-4ef5-a53a-3d0e763cdabe" />
 
 *Multi-level comparison analysis with company vs company, year vs year, vendor performance, and monthly filtering options for deep insights.*
 
@@ -305,8 +305,3 @@ MIT License - Free to use and modify
 **⭐ If this helps your venture management, please star this repository!**
 
 **💬 Questions? Open an issue and I'll help you get started!**
-
-
-<img width="1364" height="658" alt="Fig2_Interactive_Macro_Enabled_Dashboard_sh" src="https://github.com/user-attachments/assets/a3d58a60-b52b-472e-b551-e7873ab4fa08" />
-<img width="1359" height="656" alt="Fig1_Financial_Year_Table_View_showing_Apri" src="https://github.com/user-attachments/assets/28c619d8-5636-41a3-ae89-0d3b5671b288" />
-<img width="1360" height="662" alt="Fig3_Comparison_report_with_vendor_analysis" src="https://github.com/user-attachments/assets/eb327e90-afd9-4ef5-a53a-3d0e763cdabe" />
